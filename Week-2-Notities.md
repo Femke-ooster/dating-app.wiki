@@ -1,16 +1,16 @@
-#Backend Notes
-###*Week 2*
-#####_Donderdag 13 februari 2020_
+# Backend Notes
+### *Week 2*
+##### _Donderdag 13 februari 2020_
 
 Recap
 
-*node modules
-*npm 
+* node modules
+* npm 
 
-*npm init (zeggen tegen een map: dit is een node project)
-*npm install (depedencie met package en versie: 2.5.1 - major.minor.patch)
+* npm init (zeggen tegen een map: dit is een node project)
+* npm install (depedencie met package en versie: 2.5.1 - major.minor.patch)
 
-####Server
+#### Server
 Wanneer een client(web, app, game) iets opvraagt van de server.
 Response is wanneer de server(machine) iets terug geeft.
 
@@ -19,7 +19,7 @@ webpagina = response van de server
 
 
 
-####HTTP
+#### HTTP
 _een pad_
 
 Eigen http aanmaken gaat via onrequest.
@@ -31,16 +31,16 @@ Met if else statements kan je met /about bijv een nieuwe pagina maken
 
 
 
-####Express
+#### Express
 _maakt het makkelijker om features toe te voegen_
 
 API: geeft toegang tot andere informatie die al eens is gegeven.
 
 .get = method: iets wat jij als client wil hebben
-app.get ('/', callback) = */* is een positie van een bestand of map
-                          */movies* 
-                          */:id* is een identifier
-                          */static* waar je direct naartoe kan zonder het pad te hoeven volgen, het is een open bestand zonder gatekeeper
+app.get ('/', callback) = * /* is een positie van een bestand of map
+                          * /movies* 
+                          * /:id* is een identifier
+                          * /static* waar je direct naartoe kan zonder het pad te hoeven volgen, het is een open bestand zonder gatekeeper
                           Dit is dan toegankelijk voor iedereen ook de client.
 
 .post = wanneer een client iets wil sturen naar een server
@@ -49,7 +49,7 @@ app.get ('/', callback) = */* is een positie van een bestand of map
 
 
 
-####Terminal
+#### Terminal
 
 spatie = \ 
 map omhoog = cd ..
@@ -60,13 +60,13 @@ node index.js
 --------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------
 
-#Frontend Notes
-###*Week 2*
-#####_Donderdag 13 februari 2020_
+# Frontend Notes
+### *Week 2*
+##### _Donderdag 13 februari 2020_
 
 [Smashing Magazine](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
 
-####Progressive Enhancement
+#### Progressive Enhancement
 
 Cutting the Musterd test: 
 Cmd + p of cmd + shift + p of control + shift + p  _in de console_
@@ -79,20 +79,20 @@ Kijk dus eerst naar wat wel en niet ondersteund wordt bij de gebruiker op de bro
 
 In je CSS zou je bijvoorbeeld RGB en HSL gebruiken. Wordt HSL niet ondersteunt, dan wordt deze overgeslagen. Zo zullen oude browsers nog steeds de RGB kunnen gebruiken in plaat van de HSL. 
 
-####Job Stories
+#### Job Stories
 Welke feature wil je maken?
 Moet kunnen werken *zonder enhancent* van JavaScript!
 Dit betekend dat je de extra styling van je pagina zonder JavaScript zou kunnen doen.
 
 En denk aan je Progressive Enhancement: 
-*html
-*css
-*js
+* html
+* css
+* js
 
-####In de database _zonder_ JavaScript
+#### In de database _zonder_ JavaScript
 Zoek informatie over de <form> 
-*action tag
-*method tag
+* action tag
+* method tag
 
 Frontend = de laptop
 Backend  = de server (node) _we weten dat de server JS kan gebruiken, dus we kunnen wel JS gebruiken om data op te halen via de server.
@@ -135,11 +135,11 @@ JavaScript gaat door met de forloop, dit betekend dat de uitkomst al 4 keer is g
 --------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------
 
-#Project Tech Notes
-###*Week 2*
-#####_Vrijdag 14 februari 2020_
+# Project Tech Notes
+### *Week 2*
+##### _Vrijdag 14 februari 2020_
 
-####Command-line interface  (CLI)
+#### Command-line interface  (CLI)
 Alternatief voor een GUI
 
 Servers often have a CLI, not a GUI.
