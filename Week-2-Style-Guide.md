@@ -1,4 +1,4 @@
-## Style Guide
+# Style Guide
 
 #### Logo
 <img width="151" alt="image" src="https://user-images.githubusercontent.com/59652062/74548090-7efff080-4f4d-11ea-94fe-39405a81b23e.png">
