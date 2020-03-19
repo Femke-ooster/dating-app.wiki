@@ -14,14 +14,14 @@ Store HTML outside of JS
 index.ejs = eigenlijk een html bestand
 
 Wat je ziet in de browser:
-<h1>
-My cool Website
-</h1>
+`<h1>`
+`My cool Website`
+`</h1>`
 
 Wat je ziet in de server:
-<h1>
-<%= title %>
-</h1>
+`<h1>`
+`<%= title %>`
+`</h1>`
 
 <% JavaScript code %>
 
