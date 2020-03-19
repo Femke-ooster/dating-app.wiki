@@ -214,32 +214,32 @@ Wat je wil is dat je code door de boom gaat en alles vergelijkt met de tagName d
 
 #### *GOEIE CODE* get ellements by tagName
 
-<script>
-    function byTagName(node, tagName) {
-    var nodes = [];
+`<script>`
+    `function byTagName(node, tagName) {`
+    `var nodes = [];`
 
-    checkTagName(node, tagName);
+    `checkTagName(node, tagName);`
 
-    return nodes
+    `return nodes`
 
-    function checkTagName(node, tagName) {
-        var currentTagName = node.nodeName;
-        var currentTagNameLowerCase = currentTagName.toLowerCase;
-        var children = node.childrenNodes;
+    `function checkTagName(node, tagName) {`
+        `var currentTagName = node.nodeName;`
+        `var currentTagNameLowerCase = currentTagName.toLowerCase;`
+        `var children = node.childrenNodes;`
 
-        if(currentTagNameLowerCase === tagName) {
-            nodes.push(node);
-        }
+        `if(currentTagNameLowerCase === tagName) {`
+            `nodes.push(node);`
+        `}`
 
-        if(children) {
-            for(var index = 0 index < children.lenght - 1; index++) {
-                checkTagName(children[index], tagName);
-            }
-        }
-      }
-    }
+        `if(children) {`
+            `for(var index = 0 index < children.lenght - 1; index++) {`
+                `checkTagName(children[index], tagName);`
+            `}`
+        `}`
+      `}`
+    `}`
 
-console.log(
-    byTagName(document.body, "span")
-);
-</script>
+`console.log(`
+    `byTagName(document.body, "span")`
+`);`
+`</script>`
