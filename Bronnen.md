@@ -1,7 +1,7 @@
 # Bronnen
 
 #### Coding Standards
-* https://www.geeksforgeeks.org/coding-standards-and-guidelines/
+* Standards and Guidelines - https://www.geeksforgeeks.org/coding-standards-and-guidelines/
 
 #### Code Linters
 * What is code linting - https://www.freecodecamp.org/forum/t/what-is-linting-code-linting-in-javascript-explained-with-example-tools/14680 
