@@ -1,10 +1,12 @@
 # Welkom bij de Wiki
 
+In de Wiki van dit project kan je door de verschillende weken heen om te zien wat ik allemaal heb gedaan om dit project werkende te krijgen. Je kan dingen zien als mijn notities van de verschillende lessen, maar ook mijn onderzoek, benchmark en bronnen enzovoorts.
+
 In dit project zijn er verschillende opdrachten, websites en noties gemaakt over het blok Tech dat ik heb gevolgd op de HvA in het derde blok van mijn tweede jaar CMD.
 
 Om mijn individuele opdracht te bekijken, kan je op het bestand _feature_ klikken. Daar staat ook een readme om het project te kunnen starten op je eigen device.
 
-# Dating app Feature
+## Dating app Feature
 
 <img width="1000" alt="Schermafbeelding 2020-03-20 om 19 56 28" src="https://user-images.githubusercontent.com/59652062/77197296-3ce64380-6ae5-11ea-9d9c-dd3d228d9548.png">
 
