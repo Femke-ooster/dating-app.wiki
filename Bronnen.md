@@ -11,8 +11,6 @@
 * Brackets - http://brackets.io
 * Atom - https://atom.io
 
-#### Extensies
-
-#### Packages
-
 #### Template Engines
+* pug - https://pugjs.org/api/getting-started.html
+* ejs - https://ejs.co
