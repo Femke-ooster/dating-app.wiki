@@ -18,7 +18,7 @@
 #### Packages 
 * Packages voor Atom - https://atom.io/packages
 * file-icons - https://atom.io/packages/file-icons
-* atom-beutify - https://atom.io/packages/atom-beautify
+* atom-beautify - https://atom.io/packages/atom-beautify
 
 #### Benchmark dating-apps
 * E-matching - https://www.e-matching.nl/#ready
