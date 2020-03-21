@@ -63,6 +63,11 @@ Atom heb ik gebruikt voor het maken van mijn feature. Ik heb hier ook gebruik me
 
 # Packages
 
+Voor Atom zijn er een paar packages die misschien wel handig kunnen zijn voor mijn code editor. Dan heb ik het vooral over packages die mijn code beter leesbaar maken. 
+
+* file-icons
+* atom-beutify
+
 # Template Engines
 
 Ik heb onderzoek gedaan naar 2 template engines:
