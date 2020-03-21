@@ -1,18 +1,18 @@
 # Bronnen
 
-*Coding Standards*
+### *Coding Standards*
 https://www.geeksforgeeks.org/coding-standards-and-guidelines/
 
-*Code Linters*
+### *Code Linters*
 What is code linting - https://www.freecodecamp.org/forum/t/what-is-linting-code-linting-in-javascript-explained-with-example-tools/14680 
 Rules en Best Practices ESLint - https://eslint.org/docs/rules/
 
-*Editors*
+### *Editors*
 Brackets - http://brackets.io
 Atom - https://atom.io
 
-*Extensies*
+### *Extensies*
 
-*Packages*
+### *Packages*
 
-*Template Engines*
+### *Template Engines*
