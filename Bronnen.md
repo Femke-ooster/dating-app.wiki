@@ -1,5 +1,4 @@
 # Bronnen
-https://images.unsplash.com/photo-1489389944381-3471b5b30f04?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2100&q=80
 #### Coding Standards
 * Standards and Guidelines - https://www.geeksforgeeks.org/coding-standards-and-guidelines/
 
