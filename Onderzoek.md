@@ -60,3 +60,13 @@ Atom heb ik gebruikt voor het maken van mijn feature. Ik heb hier ook gebruik me
 
 .editorconfig = ook een tool die helpt, maar helpt ook achter de schermen
 *alleen voor indentatie, je wordt _niet_ gewaarschuwd bij veranderingen*
+
+# Packages
+
+# Template Engines
+
+Ik heb onderzoek gedaan naar 2 template engines:
+* pug 
+* ejs 
+
+De template engine die ik uiteindelijk heb gebruikt voor mijn project is EJS, omdat deze dezelfde code syntax heeft als JavaScript, dus dat is wel zo makkelijk.
