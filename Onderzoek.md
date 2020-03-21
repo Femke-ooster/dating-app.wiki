@@ -66,7 +66,9 @@ Atom heb ik gebruikt voor het maken van mijn feature. Ik heb hier ook gebruik me
 Voor Atom zijn er een paar packages die misschien wel handig kunnen zijn voor mijn code editor. Dan heb ik het vooral over packages die mijn code beter leesbaar maken. 
 
 * file-icons
-* atom-beutify
+* atom-beautify
+
+Ik heb de file-icons geïnstalleerd op mijn Atom editor, zo kan ik namelijk heel snel zien in wat voor bestand ik werk. Bijvoorbeeld een css, html of javascript bestand. Je kan zelfs zien wanneer je in een .ejs bestand aan het werken bent. Zo is mijn code en side-var op Atom veel overzichtelijker.
 
 # Template Engines
 
