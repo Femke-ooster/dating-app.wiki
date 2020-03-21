@@ -14,3 +14,10 @@
 #### Template Engines
 * pug - https://pugjs.org/api/getting-started.html
 * ejs - https://ejs.co
+
+#### Benchmark dating-apps
+* E-matching - https://www.e-matching.nl/#ready
+* Tinder - https://tinder.com/?lang=nl
+* Happn - https://www.happn.com/nl/
+* InnerCircle - https://www.theinnercircle.co
+* Bumble - https://bumble.com/nl/
