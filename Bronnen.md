@@ -15,6 +15,11 @@
 * pug - https://pugjs.org/api/getting-started.html
 * ejs - https://ejs.co
 
+#### Packages 
+* Packages voor Atom - https://atom.io/packages
+* file-icons - https://atom.io/packages/file-icons
+* atom-beutify - https://atom.io/packages/atom-beautify
+
 #### Benchmark dating-apps
 * E-matching - https://www.e-matching.nl/#ready
 * Tinder - https://tinder.com/?lang=nl
