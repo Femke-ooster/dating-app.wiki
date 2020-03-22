@@ -96,6 +96,8 @@ An extension must fulfill a single purpose that is narrowly defined and easy to 
 
 # Packages
 
+Een pakkage voor je editor is eigenlijk een kleine extensie voor je text-editor. Dit betekend dat er nieuwe functies kunnen worden toegevoegd om de werkervaring of organisatie te verbeteren.
+
 Voor Atom zijn er een paar packages die misschien wel handig kunnen zijn voor mijn code editor. Dan heb ik het vooral over packages die mijn code beter leesbaar maken. 
 
 * file-icons
