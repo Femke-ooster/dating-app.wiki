@@ -11,6 +11,13 @@ Uiteindelijk ligt het ook aan de voorkeuren van de developer.
 
 Je wil zo veel mogelijk verkomen dat er fouten zitten in je code die je niet meer kan vinden.
 
+Advantages of Coding Guidelines:
+
+* Coding guidelines increase the efficiency of the software and reduces the development time.
+* Coding guidelines help in detecting errors in the early phases, so it helps to reduce the extra cost incurred by the software project.
+* If coding guidelines are maintained properly, then the software code increases readability and understandability thus it reduces the complexity of the code.
+* It reduces the hidden cost for developing the software.
+
 # Code Linters
 
 *Linters* - voor consistente code
@@ -44,7 +51,27 @@ _Een tool die jouw code analyseert en je waarschuwt wanneer er styliste of synta
 
 > Prettier
 
+lint, or a linter, is a tool that analyzes source code to flag programming errors, bugs, stylistic errors, and suspicious constructs.[1] The term originates from a Unix utility that examined C language source code.[2]
+
 # Editors
+
+#### Lightweight editors
+
+“Lightweight editors” are not as powerful as IDEs, but they’re fast, elegant and simple.
+
+They are mainly used to open and edit a file instantly.
+
+The main difference between a “lightweight editor” and an “IDE” is that an IDE works on a project-level, so it loads much more data on start, analyzes the project structure if needed and so on. A lightweight editor is much faster if we need only one file.
+
+In practice, lightweight editors may have a lot of plugins including directory-level syntax analyzers and autocompleters, so there’s no strict border between a lightweight editor and an IDE.
+
+The following options deserve your attention:
+
+Atom (cross-platform, free).
+Visual Studio Code (cross-platform, free).
+Sublime Text (cross-platform, shareware).
+Notepad++ (Windows, free).
+Vim and Emacs are also cool if you know how to use them.
 
 De code editors die ik heb gebruikt voor dit project zijn Brackets en Atom.
 
@@ -53,6 +80,12 @@ Brackets heb ik vooral gebruikt om aantekeningen in te maken en wanneer ik een s
 Atom heb ik gebruikt voor het maken van mijn feature. Ik heb hier ook gebruik met EJS linter gemaakt. Deze editor is namelijk iet meer _advanced_ dan brackets en kan meer extensies en code linters aan.
 
 # Extensies
+
+What are extensions?
+
+Extensions are small software programs that customize the browsing experience. They enable users to tailor Chrome functionality and behavior to individual needs or preferences. They are built on web technologies such as HTML, JavaScript, and CSS.
+
+An extension must fulfill a single purpose that is narrowly defined and easy to understand. A single extension can include multiple components and a range of functionality, as long as everything contributes towards a common purpose.
 
 * Extensie in je editor     = meteen feedback
 * npm in your package.json  = git commit wordt afgebroken als er fouten inzitten
@@ -71,6 +104,8 @@ Voor Atom zijn er een paar packages die misschien wel handig kunnen zijn voor mi
 Ik heb de file-icons geïnstalleerd op mijn Atom editor, zo kan ik namelijk heel snel zien in wat voor bestand ik werk. Bijvoorbeeld een css, html of javascript bestand. Je kan zelfs zien wanneer je in een .ejs bestand aan het werken bent. Zo is mijn code en side-var op Atom veel overzichtelijker.
 
 # Template Engines
+
+Briefly, a template engine is a tool that you can use to do programming tasks involving a lot of textual data. The most common usage is HTML generation in web applications. Specifically in Python, we have a few options right now if you want one template engine, like jinja or mako. Here we are going to find out how a template engine works by digging in the template module of the tornado web framework, it is a simple system so we can focus on the basic ideas of the process.
 
 Ik heb onderzoek gedaan naar 2 template engines:
 * pug 
