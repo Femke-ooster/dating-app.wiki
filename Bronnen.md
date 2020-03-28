@@ -32,5 +32,8 @@
 * InnerCircle - https://www.theinnercircle.co
 * Bumble - https://bumble.com/nl/
 
-#### Scope
-* Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+#### Scope - Context - Closure - Hoisting
+* Scope - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+* Context - Ryan Morr, 16 augustus 2013, http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+* Closure - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+* Hoisting - w3schools.com/js/js_hoisting.asp
