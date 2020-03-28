@@ -31,3 +31,6 @@
 * Happn - https://www.happn.com/nl/
 * InnerCircle - https://www.theinnercircle.co
 * Bumble - https://bumble.com/nl/
+
+#### Scope
+* Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
