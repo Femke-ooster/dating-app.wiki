@@ -20,9 +20,6 @@ Global scope example:
 `var name = 'Hammad';`
 
 Local scope Example:
-
-`// Global Scope`
-
 `function someFunction() {`
     `// Local Scope #1`
 
@@ -31,6 +28,10 @@ Local scope Example:
 
     `}`
 `}`
+
+Een global scope is dus bijvoorbeeld wanneer je een variabele aanmaakt en deze bovenaan in je JavaScript zet. Die variabele kan je dus altijd en overal gebruiken.
+
+Bij een local scope zit je in een functie. Dit betekend dat als je in een functie zit en daar een variabele wordt aangemaakt, deze niet gebruikt kan worden buiten de functie. Deze is alleen "lokaal" te gebruiken.
 
 > "Block statements like if and switch conditions or for and while loops, unlike functions,  don't create a new scope. Variables defined inside of a block statement will remain in the scope they were already in."
 
@@ -45,6 +46,36 @@ Local scope Example:
 
 > "If scope is in the method of an object, context will be the object the method is part of."
 
+
+this. keyword = uitkomstvan context
+
+`const test = {`  
+    `prop:42;`  
+    `func: function() {`  
+    `return this.prop;`  
+    `}`  
+`}`
+
+this. = context en is dynamisch
+
+Dit betekend dat this. refereert naar de functie waar die nu inzit. Wanneer je zoals in het voorbeeld de data van het element "prop" wil hebben, kan je dit doen door `this.prop` te returns. Dit geeft jou als uitkomt: 42.
+
+dus kan veranderen wanneer je het keyword new gebruikt
+
+`function notification(label) {`
+    `this.label = label`
+    
+    `this.show = function`
+    `console log('show')`
+        `//show notification`
+`}`
+
+`var newMessageNotification = new notification(' new message')`
+
+`newMessageNotification.show()`
+
+> "If scope is in the method of an object, context will be the object the method is part of."
+
 # Closure
 
 ![img width="1000" alt= Schermafbeelding 2020-03-28 om 15 34 13](https://user-images.githubusercontent.com/59652062/77825446-ae3b7d00-7109-11ea-98f1-a7a231d71010.png)
@@ -52,6 +83,18 @@ Local scope Example:
 > "A Closure is created when an inner function tries to access the scope chain of its outer function meaning the variables outside of the immediate lexical scope. Closures contain their own scope chain, the scope chain of their parents and the global scope."
 
 > "A closure can also access the variables of its outer function even after the function has returned. This allows the returned function to maintain access to all the resources of the outer function."
+
+Een voorbeeld van closure is bijvoorbeeld:
+
+`const myName = 'Femke'`  
+
+`function printName() {`  
+    `console.log(myName)`  
+`}`
+
+`printName();`
+
+Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken in een functie die buiten de functie staat.
 
 
 # Hoisting
