@@ -31,10 +31,12 @@ Een global scope is dus bijvoorbeeld wanneer je een variabele aanmaakt en deze b
 
 Bij een local scope zit je in een functie. Dit betekend dat als je in een functie zit en daar een variabele wordt aangemaakt, deze niet gebruikt kan worden buiten de functie. Deze is alleen "lokaal" te gebruiken.
 
+> "Block statements like if and switch conditions or for and while loops, unlike functions,  don't create a new scope. Variables defined inside of a block statement will remain in the scope they were already in."
+
+Er word alleen een nieuwe scope aangemaakt door middel van functies. Een if else statement doet dit bijvoorbeeld niet.
+
 Waar je dus rekening mee moet houden is dat je je variabele altijd in de juiste scope neerzet. Wanneer je dat niet doet kan je variabele niet gevonden worden door JavaScript en werkt je code niet. 
 
 De veiligste manier is om je belangrijkste variabelen, die je veel nodig gaat hebben, bovenin je code te zetten. Zo weet je zeker dat deze altijd te verkrijgen zijn. 
 
 Wanneer je dit niet doet en veel variabele aanmaakt op random plekken in je code, kan je uren zoeken om je errors te achterhalen. Doe dit dus altijd netjes en gestructureerd! 
-
-> "Block statements like if and switch conditions or for and while loops, unlike functions,  don't create a new scope. Variables defined inside of a block statement will remain in the scope they were already in."
