@@ -184,47 +184,47 @@ _proto_: Array(0)
 alle functies en properties van een array
 
 
-var array = new Array('henk', 'jan')
-var array = ['henk', 'jan']
-^ doet hetzelfde
+`var array = new Array('henk', 'jan')`  
+`var array = ['henk', 'jan']`  
+`^ doet hetzelfde`  
 
 constructor = altijd hoofdletter
 
-Array(args) {
-...
-}
+`Array(args) {`  
+`...`  
+`}`  
 
 
 
-var person = {
-    name: 'henk'
-    age: 25
-    speak: function() {
-        console.log('Hello, my name is ${this.name}');
-    }
-}
+`var person = {`  
+    `name: 'henk'`  
+    `age: 25`  
+    `speak: function() {`  
+        `console.log('Hello, my name is ${this.name}');`  
+    `}`  
+`}`
 
-var person2 = {
-    name: 'henk'
-    age: 25
-}
+`var person2 = {`  
+    `name: 'henk'`  
+    `age: 25`  
+`}`
 
-var person3 = {
-    name: 'henk'
-    age: 25
-}
+`var person3 = {`  
+    `name: 'henk'`  
+    `age: 25`  
+`}`
 
 ^ heel veel text
 
 *beter: gebruik een constuctor*
 
-function Person(name, age) {
-    this.name = name;
-    this.age = age;
-    this.greeting = function() {
-    console.log('hello, my name is ${this.name}');
-    }
-}
+`function Person(name, age) {`  
+    `this.name = name;`  
+    `this.age = age;`  
+    `this.greeting = function() {`  
+    `console.log('hello, my name is ${this.name}');`  
+    `}`  
+`}`
 
 var henk = new Person('henk, 25);
 
@@ -234,11 +234,11 @@ greeting is static method =  buiten instancies leven
 
 
 
-Person.prototype.greeting = function() {
-    console.log('hello, my name is ${this.name}');
-}
+`Person.prototype.greeting = function() {`  
+    `console.log('hello, my name is ${this.name}');`  
+`}`
 
-var henk = new Person('henke', 25)
+`var henk = new Person('henke', 25)`
 
 henk 
 > Person {name: 'henk', age: 25}
@@ -262,14 +262,6 @@ This is een keyword wat refereert naar property binnen de functie waarin je nu w
 
 Functie aanroepen zonder context is window.greeting()
 Dus je krijgt de global scope van .this
-
-
-https://tylermcginnis.com/beginners-guide-to-javascript-prototype/ 
-
-
-
-_https://scotch.io/tutorials/understanding-scope-in-javascript_
-Hammad Ahmed, februari 2017
 
 
 
