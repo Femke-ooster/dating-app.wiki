@@ -20,3 +20,7 @@ Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken
 
 Waarom dit kan heeft weer te maken met scoping.  
 In JavaScript heeft elke scope toegang tot de scope daarbuiten. Dit betekend in het geval van het voorbeeld dat de functie "printName" als local scope toegang heeft tot de global scope, namelijk alle dingen daarbuiten. Zo kan hij de waarde van "myName" verkrijgen.
+
+Waar je dus rekening mee moet houden, is dat variabele die in je global scope staan door alle functies gebruikt kan worden. Dit betekend dus ook dat je zo veel mogelijk variabele wil declareren bovenin je code. Wanneer je dit niet doet en een variabele in de verkeerde scope zet, kan dit errors opleveren die niet snel te vinden zijn en daarnaast niet nodig hoeven te zijn.
+
+Closure is dus een begrip die je moet begrijpen en waar je goed op moet letten. Weet waar je je variabelen declareert en welke functies hier toegang tot hebben!
