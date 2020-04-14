@@ -34,6 +34,13 @@
 
 #### Scope - Context - Closure - Hoisting
 * Scope - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+
 * Context - Ryan Morr, 16 augustus 2013, http://ryanmorr.com/understanding-scope-and-context-in-javascript/
+* Context - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+
 * Closure - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
+* Closure - Web Dev Simplified, 3 December 2019, _https://www.youtube.com/watch?v=3a0I8ICR1Vg_
+
 * Hoisting - w3schools.com/js/js_hoisting.asp
+* Hoisting - DavSage, 16 juni 2019, https://www.youtube.com/watch?v=aT1WFBmHstw
+* Hoisting - Jantcu, 12 februari 2020, https://www.youtube.com/watch?v=EgRpux3bi-8&t=3s
