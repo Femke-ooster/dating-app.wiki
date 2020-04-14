@@ -16,4 +16,7 @@ Een voorbeeld van closure is bijvoorbeeld:
 
 `printName();`
 
-Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken in een functie die buiten de functie staat.
+Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken in een functie die buiten de functie staat. Dit kan alleen met JavaScript, bij andere code talen kan dit niet!
+
+Waarom dit kan heeft weer te maken met scoping.  
+In JavaScript heeft elke scope toegang tot de scope daarbuiten. Dit betekend in het geval van het voorbeeld dat de functie "printName" als local scope toegang heeft tot de global scope, namelijk alle dingen daarbuiten. Zo kan hij de waarde van "myName" verkrijgen.
