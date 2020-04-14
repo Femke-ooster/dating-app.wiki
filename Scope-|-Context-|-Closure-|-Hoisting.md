@@ -15,18 +15,16 @@ Variables defined inside a function are in local scope while variables defined o
 
 Global scope example:
 
-`// the scope is by default global`
+`// the scope is by default global`  
+`var name = 'Hammad';`  
 
-`var name = 'Hammad';`
-
-Local scope Example:
-`function someFunction() {`
-    `// Local Scope #1`
-
-    `function someOtherFunction() {`
-        `// Local Scope #2`
-
-    `}`
+`Local scope Example:`  
+`// Global Scope`  
+`function someFunction() {`  
+    `// Local Scope #1`  
+    `function someOtherFunction() {`  
+        `// Local Scope #2`  
+    `}`  
 `}`
 
 Een global scope is dus bijvoorbeeld wanneer je een variabele aanmaakt en deze bovenaan in je JavaScript zet. Die variabele kan je dus altijd en overal gebruiken.
@@ -107,8 +105,59 @@ Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken
 > "Declare Your Variables At the Top !
 Hoisting is (to many developers) an unknown or overlooked behavior of JavaScript."
 
+![IMG_4516](https://user-images.githubusercontent.com/59652062/79201158-eba54780-7e37-11ea-998a-a57caea67a8b.png)
+
 > "If a developer doesn't understand hoisting, programs may contain bugs (errors)."
 
 > "To avoid bugs, always declare all variables at the beginning of every scope."
 
 > "Since this is how JavaScript interprets the code, it is always a good rule."
+
+Hoisting is dus eigenlijk een standaard in JavaScript. Het zorgt ervoor dat er altijd een variabele wordt aangemaakt voor een declaratie en die komt dan bovenin je code te staan (global of local). 
+
+Bijvoorbeeld, dit is wat wij zien:
+
+`function A() {`  
+  `x = 4`  
+  `console.log(x)`  
+`}`
+
+`A();`
+
+Dit is wat JavaScript doet op de achtergrond:
+
+`function A() {`  
+  `var x`  
+  `x = 4`  
+  `console.log(x)`  
+`}`
+
+`A();`
+
+JavaScript maakt dus zelf een variabele aan die bovenin de code wordt gezet. Dit keer betekend dat bovenin de functie, omdat de variabele in een local scope zit, namelijk in een functie.
+
+Wat hoisting niet kan doen is een op de juiste plek zetten wanneer jij zelf de code verkeerd hebt geschreven. Dit betekend bijvoorbeeld dat als je een variabele opvraagt hij is aangemaakt, de console jouw een error geeft. 
+
+Bijvoorbeeld, als jij dit opschrijft: 
+
+`function A() {`  
+  `console.log(x)`  
+  `x = 4`  
+`}`
+
+`A();`
+
+Zal JavaScript nog steeds dit doen op de achtergrond:
+
+`function A() {` 
+  `var x`  
+  `console.log(x)`  
+  `x = 4`  
+`}`
+
+`A();`
+
+Maar dit geeft nog steeds een error.  
+Dit komt omdat "x" nog niet gedefinieerd is voordat hij wordt geroepen. Dit soort problemen kan JavaScript door middel van hoisting dus niet voor jou oplossen.
+
+Wat dit betekend is dat je altijd moet letten op je code en je variabelen altijd moet declareren bovenaan je JavaScript document. Wanneer je dit niet doet of niet begrijpt, levert dit vele errors op die lastig te vinden zullen zijn. Dus wees altijd netjes met je code!
