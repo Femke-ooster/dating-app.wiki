@@ -14,18 +14,20 @@ In the JavaScript language there are two types of scopes:
 Variables defined inside a function are in local scope while variables defined outside of a function are in the global scope. Each function when invoked creates a new scope.
 
 Global scope example:
-
-`// the scope is by default global`  
-`var name = 'Hammad';`  
-
-`Local scope Example:`  
-`// Global Scope`  
-`function someFunction() {`  
-    `// Local Scope #1`  
-    `function someOtherFunction() {`  
-        `// Local Scope #2`  
-    `}`  
-`}`
+```
+// the scope is by default global 
+var name = 'Hammad';  
+```
+Local scope Example:
+```  
+// Global Scope
+function someFunction() {  
+    // Local Scope #1
+    function someOtherFunction() { 
+        // Local Scope #2  
+    }  
+}
+```
 
 Een global scope is dus bijvoorbeeld wanneer je een variabele aanmaakt en deze bovenaan in je JavaScript zet. Die variabele kan je dus altijd en overal gebruiken.
 
