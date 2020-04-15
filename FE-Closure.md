@@ -8,14 +8,14 @@
 
 Een voorbeeld van closure is bijvoorbeeld:
 
-`const myName = 'Femke'`  
+```const myName = 'Femke'
 
-`function printName() {`  
-    `console.log(myName)`  
-`}`
+function printName() {
+    console.log(myName)
+}
 
-`printName();`
-
+printName();
+```
 Wanneer je een closure gebruikt, betekend dat dat je een variabele kan gebruiken in een functie die buiten de functie staat. Dit kan alleen met JavaScript, bij andere code talen kan dit niet!
 
 Waarom dit kan heeft weer te maken met scoping.  
