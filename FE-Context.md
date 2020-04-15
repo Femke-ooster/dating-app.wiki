@@ -13,12 +13,14 @@ Context is een lastig begrip om te begrijpen. Het klinkt heel vaag en lijkt stee
 
 Hieronder een voorbeeld van context:
 
-`const test = {`  
-    `prop:42;`  
-    `func: function() {`  
-    `return this.prop;`  
-    `}`  
-`}`
+```
+const test = {
+    prop:42;  
+    func: function() { 
+     return this.prop; 
+    } 
+}
+```
 
 Dit betekend dat this. refereert naar de functie waar die nu inzit. Wanneer je zoals in het voorbeeld de data van het element "prop" wil hebben, kan je dit doen door `this.prop` te returns. Dit geeft jou als uitkomt: 42.
 
