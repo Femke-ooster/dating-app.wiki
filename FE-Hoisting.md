@@ -20,22 +20,26 @@ Hoisting is dus eigenlijk een standaard in JavaScript. Het zorgt ervoor dat er a
 
 Bijvoorbeeld, dit is wat wij zien:
 
-`function A() {`  
-  `x = 4`  
-  `console.log(x)`  
-`}`
+```
+function A() { 
+  x = 4
+  console.log(x)  
+}
 
-`A();`
+A();
+```
 
 Dit is wat JavaScript doet op de achtergrond:
 
-`function A() {`  
-  `var x`  
-  `x = 4`  
-  `console.log(x)`  
-`}`
+```
+function A() { 
+  var x  
+  x = 4  
+  console.log(x) 
+}
 
-`A();`
+A();
+```
 
 JavaScript maakt dus zelf een variabele aan die bovenin de code wordt gezet. Dit keer betekend dat bovenin de functie, omdat de variabele in een local scope zit, namelijk in een functie.
 
@@ -43,22 +47,26 @@ Wat hoisting niet kan doen is een op de juiste plek zetten wanneer jij zelf de c
 
 Bijvoorbeeld, als jij dit opschrijft: 
 
-`function A() {`  
-  `console.log(x)`  
-  `x = 4`  
-`}`
+```
+function A() {  
+  console.log(x) 
+  x = 4 
+}
 
-`A();`
+A();
+```
 
 Zal JavaScript nog steeds dit doen op de achtergrond:
 
-`function A() {` 
-  `var x`  
-  `console.log(x)`  
-  `x = 4`  
-`}`
+```
+function A() {
+  var x  
+  console.log(x)  
+  x = 4
+}
 
-`A();`
+A();
+```
 
 Maar dit geeft nog steeds een error.  
 Dit komt omdat "x" nog niet gedefinieerd is voordat hij wordt geroepen. Dit soort problemen kan JavaScript door middel van hoisting dus niet voor jou oplossen.
