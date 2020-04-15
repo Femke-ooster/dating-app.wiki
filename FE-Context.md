@@ -17,7 +17,7 @@ Hieronder een voorbeeld van context:
 const test = {
     prop:42;  
     func: function() { 
-     return this.prop; 
+        return this.prop; 
     } 
 }
 ```
