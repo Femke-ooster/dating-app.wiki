@@ -32,7 +32,7 @@
 * InnerCircle - https://www.theinnercircle.co
 * Bumble - https://bumble.com/nl/
 
-#### Scope - Context - Closure - Hoisting
+#### Scope - Context - Closure - Hoisting - Progressive Enhancement
 * Scope - Hammad Ahmed, februari 2017, _https://scotch.io/tutorials/understanding-scope-in-javascript_
 
 * Context - Ryan Morr, 16 augustus 2013, http://ryanmorr.com/understanding-scope-and-context-in-javascript/
@@ -44,3 +44,5 @@
 * Hoisting - w3schools.com/js/js_hoisting.asp
 * Hoisting - DavSage, 16 juni 2019, https://www.youtube.com/watch?v=aT1WFBmHstw
 * Hoisting - Jantcu, 12 februari 2020, https://www.youtube.com/watch?v=EgRpux3bi-8&t=3s
+
+* Progressive Enhancement - Afbeelding webpagina met alleen HTML: Stack Overflow, mei 2014, https://meta.stackexchange.com/questions/191156/stack-overflow-site-loads-in-plain-html-page
